@@ -1,0 +1,10 @@
+# Recommended Python version: 3.10
+streamlit==1.28.0
+pandas==2.0.3
+numpy==1.24.3
+scikit-learn==1.2.2
+xgboost==1.7.6
+joblib==1.5.1
+matplotlib>=3.7
+seaborn>=0.12
+scipy>=1.10
